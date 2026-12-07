@@ -36,7 +36,8 @@ export function ProjectsGrid({ featuredOnly = false, limit, showFilters = true }
 
   const filtered = useMemo(() => {
     const filtering = active !== 'all'
-    let list = featuredOnly && !filtering ? projects.filter((p) => p.featured) : projects
+    let list = [...projects].sort((a, b) => (a.order ?? 999) - (b.order ?? 999))
+    if (featuredOnly && !filtering) list = list.filter((p) => p.featured)
     if (filtering) {
       list = list.filter((p) => projectMatchesSubject(p.slug, p.categories, active))
     }

@@ -1,5 +1,93 @@
 [
   {
+    "id": "proj024",
+    "slug": "sar-saudi-railway",
+    "title": "SAR — Saudi Arabia Railways (Delivered + Upcoming CMS)",
+    "company": "SPARK",
+    "industry": "Transportation / National Railways",
+    "clientRegion": "Saudi Arabia",
+    "duration": "Recent / Current",
+    "categories": [
+      "CMS",
+      "Umbraco",
+      "Saudi",
+      "Enterprise",
+      "Railway",
+      "PIF",
+      "Lead"
+    ],
+    "shortDescription": "Saudi Arabia Railways (SAR) — mainstream website delivered; upcoming national CMS under development (led). PIF-owned rail operator: Haramain High-Speed, North Train, East Train.",
+    "description": "Saudi Arabia Railways (SAR) is the state-owned national railway company of Saudi Arabia (est. 2006, owned by PIF), operating intercity passenger and freight networks including the Haramain High-Speed Railway, the North Train, and the East Train. At SPARK I recently delivered the mainstream SAR digital/website work and I am leading the upcoming SAR CMS site currently under development—enterprise Umbraco delivery for passenger and corporate audiences, presented without confidential internals.",
+    "businessProblem": "SAR needed a reliable national digital presence now, plus a next-generation CMS foundation for ongoing passenger/corporate publishing at Kingdom scale.",
+    "solution": "Delivered the live mainstream SAR website/system on Umbraco, then led the upcoming CMS initiative now under development—covering content architecture, localization, publishing, and enterprise delivery practices for Haramain / North / East Train audiences.",
+    "responsibilities": [
+      "Led delivery of SAR mainstream website / digital presence (delivered)",
+      "Leading the upcoming SAR CMS site currently under development",
+      "Drove Umbraco enterprise architecture, localization, and publishing workflows",
+      "Coordinated SPARK delivery cadence for Saudi national railway brand requirements"
+    ],
+    "technicalHighlights": [
+      "Mainstream SAR site delivered; upcoming CMS under development (lead)",
+      "National PIF-owned railway digital presence",
+      "Haramain High-Speed, North Train, East Train content readiness",
+      "Umbraco enterprise CMS delivery for Saudi public-sector brand"
+    ],
+    "database": "Microsoft SQL Server",
+    "deploymentEnvironment": "Enterprise client hosting (Saudi Arabia)",
+    "results": "Delivered SAR mainstream digital presence and advancing the upcoming CMS under leadership—strengthening national railway digital readiness for passenger and corporate audiences.",
+    "coverImage": "/uploads/brands/sar-cover.png",
+    "gallery": [
+      "/uploads/brands/sar-cover.png"
+    ],
+    "technologies": [
+      "Umbraco",
+      "ASP.NET Core",
+      "HTML",
+      "CMS",
+      "SQL Server",
+      "Localization"
+    ],
+    "architecture": "Umbraco CMS mainstream website architecture for Saudi Arabia Railways, with ASP.NET Core services and localized content delivery.",
+    "modules": [
+      "Mainstream Website (Delivered)",
+      "Upcoming CMS (Under Development — Lead)",
+      "Passenger / Network Content",
+      "Enterprise CMS",
+      "Localization",
+      "Publishing"
+    ],
+    "features": [
+      "Mainstream SAR website delivered",
+      "Upcoming CMS site under development (led)",
+      "National passenger & freight railway brand presence",
+      "Haramain / North Train / East Train content readiness",
+      "Enterprise Umbraco CMS delivery"
+    ],
+    "caseStudy": {
+      "problem": "National railway needed both a delivered mainstream site and a led upcoming CMS for long-term publishing.",
+      "challenges": [
+        "Deliver live national brand presence while planning next CMS",
+        "Lead upcoming CMS without disrupting delivered site operations",
+        "Localization quality for Saudi public digital services"
+      ],
+      "architecture": "Umbraco mainstream CMS for Saudi Arabia Railways (SAR).",
+      "database": "Microsoft SQL Server",
+      "api": "CMS publishing workflows.",
+      "performance": "Iterative redevelopment under live constraints.",
+      "businessValue": "Delivered now + led upcoming CMS path for SAR’s national digital platform.",
+      "lessonsLearned": [
+        "National brands need a delivered surface and a led CMS roadmap in parallel",
+        "Lead ownership on upcoming CMS keeps architecture coherent with live delivery"
+      ],
+      "flowDiagrams": [],
+      "images": []
+    },
+    "featured": true,
+    "order": 1,
+    "completedAt": null,
+    "liveDemoUrl": "https://www.sar.com.sa/"
+  },
+  {
     "id": "proj011",
     "slug": "ajc-al-jazeera-capital",
     "title": "Aljazira Capital (AJC)",
@@ -98,7 +186,7 @@
       "images": []
     },
     "featured": true,
-    "order": 1,
+    "order": 2,
     "completedAt": null
   },
   {
@@ -187,7 +275,7 @@
       ]
     },
     "featured": true,
-    "order": 2,
+    "order": 3,
     "completedAt": null
   },
   {
@@ -281,7 +369,7 @@
       ]
     },
     "featured": true,
-    "order": 3,
+    "order": 4,
     "completedAt": null
   },
   {
@@ -390,7 +478,7 @@
       ]
     },
     "featured": true,
-    "order": 4,
+    "order": 5,
     "completedAt": null,
     "liveDemoUrl": "https://mintsubs.com/"
   },
@@ -483,7 +571,7 @@
       ]
     },
     "featured": true,
-    "order": 5,
+    "order": 6,
     "completedAt": null,
     "liveDemoUrl": "https://www.oncoclinicgroup.com/"
   },
@@ -574,7 +662,7 @@
       "images": []
     },
     "featured": true,
-    "order": 6,
+    "order": 7,
     "completedAt": null,
     "liveDemoUrl": "https://pb.com.sa/"
   },
@@ -662,7 +750,7 @@
       ]
     },
     "featured": true,
-    "order": 7,
+    "order": 8,
     "completedAt": null
   },
   {
@@ -744,7 +832,7 @@
       "images": []
     },
     "featured": true,
-    "order": 8,
+    "order": 9,
     "completedAt": null,
     "liveDemoUrl": "https://meem.com.sa/"
   },
@@ -829,7 +917,7 @@
       "images": []
     },
     "featured": true,
-    "order": 9,
+    "order": 10,
     "completedAt": null,
     "liveDemoUrl": "https://www.ithmaarbank.com/"
   },
@@ -908,7 +996,7 @@
       ]
     },
     "featured": true,
-    "order": 10,
+    "order": 11,
     "completedAt": null
   },
   {
@@ -1019,7 +1107,7 @@
       "images": []
     },
     "featured": true,
-    "order": 11,
+    "order": 12,
     "completedAt": null,
     "liveDemoUrl": "https://wearespark.me/"
   },
@@ -1113,7 +1201,7 @@
       ]
     },
     "featured": true,
-    "order": 12,
+    "order": 13,
     "completedAt": null
   },
   {
@@ -1205,94 +1293,6 @@
     "liveDemoUrl": "https://www.alfaisaliah.com/"
   },
   {
-    "id": "proj024",
-    "slug": "sar-saudi-railway",
-    "title": "SAR — Saudi Arabia Railways (Delivered + Upcoming CMS)",
-    "company": "SPARK",
-    "industry": "Transportation / National Railways",
-    "clientRegion": "Saudi Arabia",
-    "duration": "Recent / Current",
-    "categories": [
-      "CMS",
-      "Umbraco",
-      "Saudi",
-      "Enterprise",
-      "Railway",
-      "PIF",
-      "Lead"
-    ],
-    "shortDescription": "Saudi Arabia Railways (SAR) — mainstream website delivered; upcoming national CMS under development (led). PIF-owned rail operator: Haramain High-Speed, North Train, East Train.",
-    "description": "Saudi Arabia Railways (SAR) is the state-owned national railway company of Saudi Arabia (est. 2006, owned by PIF), operating intercity passenger and freight networks including the Haramain High-Speed Railway, the North Train, and the East Train. At SPARK I recently delivered the mainstream SAR digital/website work and I am leading the upcoming SAR CMS site currently under development—enterprise Umbraco delivery for passenger and corporate audiences, presented without confidential internals.",
-    "businessProblem": "SAR needed a reliable national digital presence now, plus a next-generation CMS foundation for ongoing passenger/corporate publishing at Kingdom scale.",
-    "solution": "Delivered the live mainstream SAR website/system on Umbraco, then led the upcoming CMS initiative now under development—covering content architecture, localization, publishing, and enterprise delivery practices for Haramain / North / East Train audiences.",
-    "responsibilities": [
-      "Led delivery of SAR mainstream website / digital presence (delivered)",
-      "Leading the upcoming SAR CMS site currently under development",
-      "Drove Umbraco enterprise architecture, localization, and publishing workflows",
-      "Coordinated SPARK delivery cadence for Saudi national railway brand requirements"
-    ],
-    "technicalHighlights": [
-      "Mainstream SAR site delivered; upcoming CMS under development (lead)",
-      "National PIF-owned railway digital presence",
-      "Haramain High-Speed, North Train, East Train content readiness",
-      "Umbraco enterprise CMS delivery for Saudi public-sector brand"
-    ],
-    "database": "Microsoft SQL Server",
-    "deploymentEnvironment": "Enterprise client hosting (Saudi Arabia)",
-    "results": "Delivered SAR mainstream digital presence and advancing the upcoming CMS under leadership—strengthening national railway digital readiness for passenger and corporate audiences.",
-    "coverImage": "/uploads/brands/sar-cover.png",
-    "gallery": [
-      "/uploads/brands/sar-cover.png"
-    ],
-    "technologies": [
-      "Umbraco",
-      "ASP.NET Core",
-      "HTML",
-      "CMS",
-      "SQL Server",
-      "Localization"
-    ],
-    "architecture": "Umbraco CMS mainstream website architecture for Saudi Arabia Railways, with ASP.NET Core services and localized content delivery.",
-    "modules": [
-      "Mainstream Website (Delivered)",
-      "Upcoming CMS (Under Development — Lead)",
-      "Passenger / Network Content",
-      "Enterprise CMS",
-      "Localization",
-      "Publishing"
-    ],
-    "features": [
-      "Mainstream SAR website delivered",
-      "Upcoming CMS site under development (led)",
-      "National passenger & freight railway brand presence",
-      "Haramain / North Train / East Train content readiness",
-      "Enterprise Umbraco CMS delivery"
-    ],
-    "caseStudy": {
-      "problem": "National railway needed both a delivered mainstream site and a led upcoming CMS for long-term publishing.",
-      "challenges": [
-        "Deliver live national brand presence while planning next CMS",
-        "Lead upcoming CMS without disrupting delivered site operations",
-        "Localization quality for Saudi public digital services"
-      ],
-      "architecture": "Umbraco mainstream CMS for Saudi Arabia Railways (SAR).",
-      "database": "Microsoft SQL Server",
-      "api": "CMS publishing workflows.",
-      "performance": "Iterative redevelopment under live constraints.",
-      "businessValue": "Delivered now + led upcoming CMS path for SAR’s national digital platform.",
-      "lessonsLearned": [
-        "National brands need a delivered surface and a led CMS roadmap in parallel",
-        "Lead ownership on upcoming CMS keeps architecture coherent with live delivery"
-      ],
-      "flowDiagrams": [],
-      "images": []
-    },
-    "featured": true,
-    "order": 2,
-    "completedAt": null,
-    "liveDemoUrl": "https://www.sar.com.sa/"
-  },
-  {
     "id": "proj026",
     "slug": "shahzad-oil-store",
     "title": "Shahzad Oil Store — Vehicle Oil Change Platform",
@@ -1367,7 +1367,7 @@
       "images": []
     },
     "featured": true,
-    "order": 17,
+    "order": 15,
     "completedAt": null,
     "liveDemoUrl": "https://shahzadoil.linkeincloud.com/"
   },
@@ -1467,7 +1467,7 @@
       "images": []
     },
     "featured": true,
-    "order": 18,
+    "order": 16,
     "completedAt": null
   },
   {
@@ -1582,7 +1582,7 @@
       "images": []
     },
     "featured": true,
-    "order": 19,
+    "order": 17,
     "completedAt": null
   },
   {
@@ -1685,7 +1685,7 @@
       "images": []
     },
     "featured": true,
-    "order": 20,
+    "order": 18,
     "completedAt": null,
     "liveDemoUrl": null
   },
@@ -1789,7 +1789,7 @@
       "images": []
     },
     "featured": true,
-    "order": 21,
+    "order": 19,
     "completedAt": null
   },
   {
@@ -1884,7 +1884,7 @@
       "images": []
     },
     "featured": true,
-    "order": 22,
+    "order": 20,
     "completedAt": null,
     "liveDemoUrl": "https://www.navetor.com/"
   },
@@ -1979,7 +1979,7 @@
       "images": []
     },
     "featured": true,
-    "order": 23,
+    "order": 21,
     "completedAt": null
   },
   {
@@ -2057,7 +2057,7 @@
       "images": []
     },
     "featured": false,
-    "order": 24,
+    "order": 22,
     "completedAt": null
   },
   {
@@ -2147,7 +2147,7 @@
       "images": []
     },
     "featured": true,
-    "order": 25,
+    "order": 23,
     "completedAt": null,
     "liveDemoUrl": "https://www.neogen.com/"
   }
