@@ -1207,37 +1207,39 @@
   {
     "id": "proj024",
     "slug": "sar-saudi-railway",
-    "title": "SAR — Saudi Arabia Railways",
+    "title": "SAR — Saudi Arabia Railways (Delivered + Upcoming CMS)",
     "company": "SPARK",
     "industry": "Transportation / National Railways",
     "clientRegion": "Saudi Arabia",
-    "duration": "",
+    "duration": "Recent / Current",
     "categories": [
       "CMS",
       "Umbraco",
       "Saudi",
       "Enterprise",
       "Railway",
-      "PIF"
+      "PIF",
+      "Lead"
     ],
-    "shortDescription": "SAR (Saudi Arabia Railways) — PIF-owned national railway (est. 2006): Haramain High-Speed, North Train, East Train; Umbraco mainstream website & CMS development and redevelopment.",
-    "description": "Saudi Arabia Railways (SAR) is the state-owned national railway company of Saudi Arabia, established in 2006 and owned by the Public Investment Fund (PIF). It manages and operates the Kingdom’s intercity passenger and freight rail networks, including the Haramain High-Speed Railway, the North Train, and the East Train. SPARK portfolio work covered development of the mainstream website/system on Umbraco and continued redevelopment of the complete SAR digital experience for passenger and corporate audiences — presented without confidential internals.",
-    "businessProblem": "As the Kingdom’s national railway operator, SAR needed a reliable mainstream website and CMS that could represent passenger and freight networks at national scale and evolve through redevelopment cycles.",
-    "solution": "Delivered and continue redeveloping SAR’s mainstream Umbraco-based website/CMS under SPARK live project delivery for the national railway brand (Haramain, North Train, East Train audiences).",
+    "shortDescription": "Saudi Arabia Railways (SAR) — mainstream website delivered; upcoming national CMS under development (led). PIF-owned rail operator: Haramain High-Speed, North Train, East Train.",
+    "description": "Saudi Arabia Railways (SAR) is the state-owned national railway company of Saudi Arabia (est. 2006, owned by PIF), operating intercity passenger and freight networks including the Haramain High-Speed Railway, the North Train, and the East Train. At SPARK I recently delivered the mainstream SAR digital/website work and I am leading the upcoming SAR CMS site currently under development—enterprise Umbraco delivery for passenger and corporate audiences, presented without confidential internals.",
+    "businessProblem": "SAR needed a reliable national digital presence now, plus a next-generation CMS foundation for ongoing passenger/corporate publishing at Kingdom scale.",
+    "solution": "Delivered the live mainstream SAR website/system on Umbraco, then led the upcoming CMS initiative now under development—covering content architecture, localization, publishing, and enterprise delivery practices for Haramain / North / East Train audiences.",
     "responsibilities": [
-      "Contributed to SAR mainstream website and CMS system delivery",
-      "Supported ongoing redevelopment of the Saudi Railway digital presence",
-      "Implemented localized HTML/CMS updates under SPARK live cadence"
+      "Led delivery of SAR mainstream website / digital presence (delivered)",
+      "Leading the upcoming SAR CMS site currently under development",
+      "Drove Umbraco enterprise architecture, localization, and publishing workflows",
+      "Coordinated SPARK delivery cadence for Saudi national railway brand requirements"
     ],
     "technicalHighlights": [
-      "National PIF-owned railway digital presence (SAR)",
-      "Coverage for Haramain High-Speed, North Train, East Train storytelling",
-      "Umbraco enterprise delivery + redevelopment cycles",
-      "Localized Gulf/Saudi content operations"
+      "Mainstream SAR site delivered; upcoming CMS under development (lead)",
+      "National PIF-owned railway digital presence",
+      "Haramain High-Speed, North Train, East Train content readiness",
+      "Umbraco enterprise CMS delivery for Saudi public-sector brand"
     ],
     "database": "Microsoft SQL Server",
     "deploymentEnvironment": "Enterprise client hosting (Saudi Arabia)",
-    "results": "Supported SAR’s mainstream railway digital presence and ongoing redevelopment of the national website/CMS for passenger and freight audiences.",
+    "results": "Delivered SAR mainstream digital presence and advancing the upcoming CMS under leadership—strengthening national railway digital readiness for passenger and corporate audiences.",
     "coverImage": "/uploads/brands/sar-cover.png",
     "gallery": [
       "/uploads/brands/sar-cover.png"
@@ -1252,40 +1254,41 @@
     ],
     "architecture": "Umbraco CMS mainstream website architecture for Saudi Arabia Railways, with ASP.NET Core services and localized content delivery.",
     "modules": [
-      "Mainstream Website",
+      "Mainstream Website (Delivered)",
+      "Upcoming CMS (Under Development — Lead)",
       "Passenger / Network Content",
       "Enterprise CMS",
       "Localization",
-      "Publishing",
-      "Redevelopment"
+      "Publishing"
     ],
     "features": [
-      "Saudi Arabia Railways mainstream website",
+      "Mainstream SAR website delivered",
+      "Upcoming CMS site under development (led)",
       "National passenger & freight railway brand presence",
       "Haramain / North Train / East Train content readiness",
-      "Complete CMS system delivery",
-      "Ongoing digital redevelopment"
+      "Enterprise Umbraco CMS delivery"
     ],
     "caseStudy": {
-      "problem": "National PIF-owned railway needed a mainstream website/CMS for intercity passenger and freight networks including Haramain High-Speed, North Train, and East Train.",
+      "problem": "National railway needed both a delivered mainstream site and a led upcoming CMS for long-term publishing.",
       "challenges": [
-        "National-brand content accuracy",
-        "Redevelopment without disrupting live audiences"
+        "Deliver live national brand presence while planning next CMS",
+        "Lead upcoming CMS without disrupting delivered site operations",
+        "Localization quality for Saudi public digital services"
       ],
       "architecture": "Umbraco mainstream CMS for Saudi Arabia Railways (SAR).",
       "database": "Microsoft SQL Server",
       "api": "CMS publishing workflows.",
       "performance": "Iterative redevelopment under live constraints.",
-      "businessValue": "Credible national railway digital presence aligned to SAR’s role as Saudi Arabia’s state-owned rail operator.",
+      "businessValue": "Delivered now + led upcoming CMS path for SAR’s national digital platform.",
       "lessonsLearned": [
-        "National brands require careful redevelopment discipline",
-        "Localization quality is mandatory for Saudi public digital services"
+        "National brands need a delivered surface and a led CMS roadmap in parallel",
+        "Lead ownership on upcoming CMS keeps architecture coherent with live delivery"
       ],
       "flowDiagrams": [],
       "images": []
     },
     "featured": true,
-    "order": 15,
+    "order": 2,
     "completedAt": null,
     "liveDemoUrl": "https://www.sar.com.sa/"
   },

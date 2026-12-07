@@ -2,18 +2,19 @@
   {
     "id": "exp001",
     "company": "SPARK",
-    "role": "Senior Software Engineer",
+    "role": "AI Engineer | Senior Software Engineer",
     "location": "Kingdom of Bahrain (Remote)",
     "startDate": "2026-02",
     "endDate": null,
     "isCurrent": true,
-    "description": "Building Umbraco CMS and ASP.NET Core platforms for Gulf enterprise clients—bilingual EN/AR sites, secure public forms (reCAPTCHA, consent, CV upload), Mailchimp/gtag marketing ops, SEO Toolkit, and AI-assisted delivery with Cursor.",
+    "description": "AI Engineer integrating LLMs and AI capabilities into enterprise .NET/Umbraco platforms at SPARK. Delivering Gulf CMS solutions and leading Saudi Arabia Railways (SAR)—mainstream site delivered; upcoming CMS under development.",
     "achievements": [
+      "Led Saudi Arabia Railways (SAR): mainstream website delivered; upcoming CMS under development (lead)",
+      "Integrated AI-powered capabilities into CMS/enterprise delivery workflows (chatbots, automation, LLM-assisted engineering)",
       "Delivered bilingual EN/AR Umbraco sites for finance, healthcare, and corporate Gulf clients (AJC, SPPC, Onco, Meem, Ithmaar, and more)",
       "Hardened public careers/contact forms with Google reCAPTCHA, privacy consent, and CV upload flows",
       "Integrated Mailchimp newsletter and Google Tag (gtag) conversion tracking for marketing operations",
       "Applied SEO Toolkit, sitemap/robots, Block List, ModelsBuilder, and Surface Controller patterns across SPARK clients",
-      "Accelerated CMS/ERP delivery using Cursor, Copilot, and Claude while maintaining enterprise review standards",
       "Implemented CI/CD with Azure DevOps and GitHub Actions, improving release reliability"
     ],
     "technologies": [
@@ -27,7 +28,10 @@
       "SEO Toolkit",
       "Google Tag (gtag)",
       "Azure DevOps",
-      "GitHub Actions"
+      "GitHub Actions",
+      "AI Integration",
+      "AI / LLM Integration",
+      ".NET 8"
     ],
     "logo": null,
     "order": 1
